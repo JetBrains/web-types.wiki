@@ -47,13 +47,13 @@
 | &nbsp;&nbsp;&nbsp;• argument
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ code completion |✅|
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ patterns |✅|
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ documentation |✅**/❌|
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ documentation |✅|
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ parameters popup |❌|
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ inspection if required |❌|
 | &nbsp;&nbsp;&nbsp;• modifiers
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ code completion |✅|
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ patterns |✅|
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ documentation |✅**/❌|
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ documentation |✅|
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ◦ parameters popup |❌|
 | &nbsp;Filter
 | &nbsp;&nbsp;&nbsp;• code completion |✅|
@@ -61,5 +61,3 @@
 | &nbsp;&nbsp;&nbsp;• signature |❌|
 
 \* Not during code completion
-
-\*\* Only during code completion
